@@ -13,21 +13,22 @@
 Follow these simple steps to spin up your browser-based Cloud PC in under 2 minutes:
 
 1. **Sign Up / Log In**  
-   Make sure you have an active [GitHub account](https://github.com).
+   [Sign in](https://github.com/login) or [sign up](https://github.com/signup) to GitHub. Ignore if you are already signed in.
 
 2. **Fork the Repository**  
-   Fork this repository to your own account by clicking the **Fork** button at the top right (btw, you can rename it to whatever you like).
+   Fork this repository to your own account by clicking the **Fork** button at the top right
+   > (btw, you can rename it to whatever you like).
 
-3. **Launch Codespace**  
+4. **Launch Codespace**  
    In your forked repository:
    * Click the green **Code** button.
    * Switch to the **Codespaces** tab.
    * Click **Create codespace on main**.
    
-4. **Initialize Container**  
+5. **Initialize Container**  
    Wait a minute for GitHub Codespaces to finish building the environment container.
 
-5. **Start Desktop Session**  
+6. **Start Desktop Session**  
    Open the VS Code terminal inside Codespaces and run:
    ```bash
    ./startup.sh
@@ -37,18 +38,15 @@ Follow these simple steps to spin up your browser-based Cloud PC in under 2 minu
    ./save.sh
    ``` 
    and then select from there)
-6. **Connect via Cloudflare**  
+7. **Connect via Cloudflare**  
    * Wait for the script execution to output the generated `https://xxxx.trycloudflare.com` URL.
-   * Open the link in any web browser and log in with the default credentials:
-     * **Username:** `cloudpc`
-     * **Password:** `in-isthebest`
-
+   * Open the link in any web browser and log in with the generated credentials.
 ---
 
 ## 📌 Important Notes
 
 * **Disposable Workspaces:** These workspaces are meant to be disposable; just delete desktop-data to start a fresh workspace
-* **Inactivity Shutdowns:** GitHub Codespaces automatically puts idle environments to sleep after a period of inactivity.
+* **Securing your session:** If you fork and start the machine without any changes, startup.sh will generate a random password every time. 
 
 ---
 
